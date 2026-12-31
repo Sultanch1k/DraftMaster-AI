@@ -1,7 +1,7 @@
 {
  "counters": {
-  "offset:en": 153,
-  "offset:ru": 153
+  "offset:en": 156,
+  "offset:ru": 156
  },
  "created_at": "2026-11-09T19:39:10.603710+00:00",
  "history": [
@@ -457,6 +457,15 @@
   },
   {
    "at": "2026-12-30T19:49:31.573521+00:00",
+   "event": "cycle",
+   "summary": {
+    "created": 3,
+    "dry": 9,
+    "live": 3
+   }
+  },
+  {
+   "at": "2026-12-31T17:03:03.070451+00:00",
    "event": "cycle",
    "summary": {
     "created": 3,
@@ -168765,6 +168774,6738 @@
    "measured_at": "2026-12-30T19:49:31.575347+00:00",
    "topic": "guide.18",
    "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4e77a8bcfcb8d37d",
+   "measured_at": "2026-12-31T17:03:03.070760+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4e77a8bcfcb8d37d",
+   "measured_at": "2026-12-31T17:03:03.070771+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4e77a8bcfcb8d37d",
+   "measured_at": "2026-12-31T17:03:03.070774+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4e77a8bcfcb8d37d",
+   "measured_at": "2026-12-31T17:03:03.070776+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9afacf609302d312",
+   "measured_at": "2026-12-31T17:03:03.070778+00:00",
+   "topic": "meta.losers",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9afacf609302d312",
+   "measured_at": "2026-12-31T17:03:03.070780+00:00",
+   "topic": "meta.losers",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9afacf609302d312",
+   "measured_at": "2026-12-31T17:03:03.070781+00:00",
+   "topic": "meta.losers",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9afacf609302d312",
+   "measured_at": "2026-12-31T17:03:03.070783+00:00",
+   "topic": "meta.losers",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "814f819bd0de6c8c",
+   "measured_at": "2026-12-31T17:03:03.070784+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "814f819bd0de6c8c",
+   "measured_at": "2026-12-31T17:03:03.070786+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "814f819bd0de6c8c",
+   "measured_at": "2026-12-31T17:03:03.070787+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "814f819bd0de6c8c",
+   "measured_at": "2026-12-31T17:03:03.070789+00:00",
+   "topic": "meta.winners",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "30839936d62a05f4",
+   "measured_at": "2026-12-31T17:03:03.070790+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "30839936d62a05f4",
+   "measured_at": "2026-12-31T17:03:03.070794+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "30839936d62a05f4",
+   "measured_at": "2026-12-31T17:03:03.070796+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "30839936d62a05f4",
+   "measured_at": "2026-12-31T17:03:03.070797+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a48dca7b44d4c83",
+   "measured_at": "2026-12-31T17:03:03.070798+00:00",
+   "topic": "matchup.2",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a48dca7b44d4c83",
+   "measured_at": "2026-12-31T17:03:03.070800+00:00",
+   "topic": "matchup.2",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a48dca7b44d4c83",
+   "measured_at": "2026-12-31T17:03:03.070801+00:00",
+   "topic": "matchup.2",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a48dca7b44d4c83",
+   "measured_at": "2026-12-31T17:03:03.070803+00:00",
+   "topic": "matchup.2",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5cee28022e9f0eba",
+   "measured_at": "2026-12-31T17:03:03.070805+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5cee28022e9f0eba",
+   "measured_at": "2026-12-31T17:03:03.070806+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5cee28022e9f0eba",
+   "measured_at": "2026-12-31T17:03:03.070808+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5cee28022e9f0eba",
+   "measured_at": "2026-12-31T17:03:03.070809+00:00",
+   "topic": "matchup.1",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2faf1d382a6714ed",
+   "measured_at": "2026-12-31T17:03:03.070811+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2faf1d382a6714ed",
+   "measured_at": "2026-12-31T17:03:03.070812+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2faf1d382a6714ed",
+   "measured_at": "2026-12-31T17:03:03.070815+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2faf1d382a6714ed",
+   "measured_at": "2026-12-31T17:03:03.070817+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ff06c4a033d3de8",
+   "measured_at": "2026-12-31T17:03:03.070818+00:00",
+   "topic": "matchup.5",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ff06c4a033d3de8",
+   "measured_at": "2026-12-31T17:03:03.070820+00:00",
+   "topic": "matchup.5",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ff06c4a033d3de8",
+   "measured_at": "2026-12-31T17:03:03.070821+00:00",
+   "topic": "matchup.5",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ff06c4a033d3de8",
+   "measured_at": "2026-12-31T17:03:03.070823+00:00",
+   "topic": "matchup.5",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "45a0da9fc9d971b3",
+   "measured_at": "2026-12-31T17:03:03.070824+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "45a0da9fc9d971b3",
+   "measured_at": "2026-12-31T17:03:03.070826+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "45a0da9fc9d971b3",
+   "measured_at": "2026-12-31T17:03:03.070827+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "45a0da9fc9d971b3",
+   "measured_at": "2026-12-31T17:03:03.070830+00:00",
+   "topic": "matchup.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "482b07a9e8e6b5c1",
+   "measured_at": "2026-12-31T17:03:03.070832+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "482b07a9e8e6b5c1",
+   "measured_at": "2026-12-31T17:03:03.070834+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "482b07a9e8e6b5c1",
+   "measured_at": "2026-12-31T17:03:03.070835+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "482b07a9e8e6b5c1",
+   "measured_at": "2026-12-31T17:03:03.070837+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cdd8c116f44d6ceb",
+   "measured_at": "2026-12-31T17:03:03.070839+00:00",
+   "topic": "matchup.8",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cdd8c116f44d6ceb",
+   "measured_at": "2026-12-31T17:03:03.070840+00:00",
+   "topic": "matchup.8",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cdd8c116f44d6ceb",
+   "measured_at": "2026-12-31T17:03:03.070841+00:00",
+   "topic": "matchup.8",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cdd8c116f44d6ceb",
+   "measured_at": "2026-12-31T17:03:03.070843+00:00",
+   "topic": "matchup.8",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2ba73590731b239f",
+   "measured_at": "2026-12-31T17:03:03.070844+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2ba73590731b239f",
+   "measured_at": "2026-12-31T17:03:03.070846+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2ba73590731b239f",
+   "measured_at": "2026-12-31T17:03:03.070847+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2ba73590731b239f",
+   "measured_at": "2026-12-31T17:03:03.070849+00:00",
+   "topic": "matchup.7",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6e904be9baf04a5c",
+   "measured_at": "2026-12-31T17:03:03.070851+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6e904be9baf04a5c",
+   "measured_at": "2026-12-31T17:03:03.070854+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6e904be9baf04a5c",
+   "measured_at": "2026-12-31T17:03:03.070856+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6e904be9baf04a5c",
+   "measured_at": "2026-12-31T17:03:03.070857+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08c1f4255bd933ee",
+   "measured_at": "2026-12-31T17:03:03.070859+00:00",
+   "topic": "matchup.11",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08c1f4255bd933ee",
+   "measured_at": "2026-12-31T17:03:03.070860+00:00",
+   "topic": "matchup.11",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08c1f4255bd933ee",
+   "measured_at": "2026-12-31T17:03:03.070862+00:00",
+   "topic": "matchup.11",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08c1f4255bd933ee",
+   "measured_at": "2026-12-31T17:03:03.070863+00:00",
+   "topic": "matchup.11",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b169df5c947f2d35",
+   "measured_at": "2026-12-31T17:03:03.070865+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b169df5c947f2d35",
+   "measured_at": "2026-12-31T17:03:03.070866+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b169df5c947f2d35",
+   "measured_at": "2026-12-31T17:03:03.070869+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b169df5c947f2d35",
+   "measured_at": "2026-12-31T17:03:03.070871+00:00",
+   "topic": "matchup.10",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ed0694f4466adca",
+   "measured_at": "2026-12-31T17:03:03.070873+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ed0694f4466adca",
+   "measured_at": "2026-12-31T17:03:03.070876+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ed0694f4466adca",
+   "measured_at": "2026-12-31T17:03:03.070877+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ed0694f4466adca",
+   "measured_at": "2026-12-31T17:03:03.070879+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "174149e33d60fb99",
+   "measured_at": "2026-12-31T17:03:03.070880+00:00",
+   "topic": "matchup.14",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "174149e33d60fb99",
+   "measured_at": "2026-12-31T17:03:03.070882+00:00",
+   "topic": "matchup.14",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "174149e33d60fb99",
+   "measured_at": "2026-12-31T17:03:03.070883+00:00",
+   "topic": "matchup.14",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "174149e33d60fb99",
+   "measured_at": "2026-12-31T17:03:03.070885+00:00",
+   "topic": "matchup.14",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "446817b0ccd2aabd",
+   "measured_at": "2026-12-31T17:03:03.070886+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "446817b0ccd2aabd",
+   "measured_at": "2026-12-31T17:03:03.070888+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "446817b0ccd2aabd",
+   "measured_at": "2026-12-31T17:03:03.070889+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "446817b0ccd2aabd",
+   "measured_at": "2026-12-31T17:03:03.070891+00:00",
+   "topic": "matchup.13",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ba156a6321af29c",
+   "measured_at": "2026-12-31T17:03:03.070892+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ba156a6321af29c",
+   "measured_at": "2026-12-31T17:03:03.070894+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ba156a6321af29c",
+   "measured_at": "2026-12-31T17:03:03.070895+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ba156a6321af29c",
+   "measured_at": "2026-12-31T17:03:03.070896+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "355adf7700263f24",
+   "measured_at": "2026-12-31T17:03:03.070898+00:00",
+   "topic": "matchup.17",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "355adf7700263f24",
+   "measured_at": "2026-12-31T17:03:03.070900+00:00",
+   "topic": "matchup.17",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "355adf7700263f24",
+   "measured_at": "2026-12-31T17:03:03.070902+00:00",
+   "topic": "matchup.17",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "355adf7700263f24",
+   "measured_at": "2026-12-31T17:03:03.070904+00:00",
+   "topic": "matchup.17",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14cf2422d2c6abc1",
+   "measured_at": "2026-12-31T17:03:03.070905+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14cf2422d2c6abc1",
+   "measured_at": "2026-12-31T17:03:03.070907+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14cf2422d2c6abc1",
+   "measured_at": "2026-12-31T17:03:03.070909+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14cf2422d2c6abc1",
+   "measured_at": "2026-12-31T17:03:03.070910+00:00",
+   "topic": "matchup.16",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d63d52988a767abf",
+   "measured_at": "2026-12-31T17:03:03.070912+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d63d52988a767abf",
+   "measured_at": "2026-12-31T17:03:03.070913+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d63d52988a767abf",
+   "measured_at": "2026-12-31T17:03:03.070915+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d63d52988a767abf",
+   "measured_at": "2026-12-31T17:03:03.070916+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07965f8166852f35",
+   "measured_at": "2026-12-31T17:03:03.070917+00:00",
+   "topic": "matchup.20",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07965f8166852f35",
+   "measured_at": "2026-12-31T17:03:03.070919+00:00",
+   "topic": "matchup.20",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07965f8166852f35",
+   "measured_at": "2026-12-31T17:03:03.070922+00:00",
+   "topic": "matchup.20",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07965f8166852f35",
+   "measured_at": "2026-12-31T17:03:03.070923+00:00",
+   "topic": "matchup.20",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fd7dcf4c2a2d1e4e",
+   "measured_at": "2026-12-31T17:03:03.070925+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fd7dcf4c2a2d1e4e",
+   "measured_at": "2026-12-31T17:03:03.070927+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fd7dcf4c2a2d1e4e",
+   "measured_at": "2026-12-31T17:03:03.070928+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fd7dcf4c2a2d1e4e",
+   "measured_at": "2026-12-31T17:03:03.070930+00:00",
+   "topic": "matchup.19",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0b8eaa24e68df28f",
+   "measured_at": "2026-12-31T17:03:03.070931+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0b8eaa24e68df28f",
+   "measured_at": "2026-12-31T17:03:03.070933+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0b8eaa24e68df28f",
+   "measured_at": "2026-12-31T17:03:03.070934+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0b8eaa24e68df28f",
+   "measured_at": "2026-12-31T17:03:03.070937+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8b1b7467d4bdee2f",
+   "measured_at": "2026-12-31T17:03:03.070939+00:00",
+   "topic": "matchup.23",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8b1b7467d4bdee2f",
+   "measured_at": "2026-12-31T17:03:03.070940+00:00",
+   "topic": "matchup.23",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8b1b7467d4bdee2f",
+   "measured_at": "2026-12-31T17:03:03.070942+00:00",
+   "topic": "matchup.23",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8b1b7467d4bdee2f",
+   "measured_at": "2026-12-31T17:03:03.070943+00:00",
+   "topic": "matchup.23",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29a5b488ba8a089b",
+   "measured_at": "2026-12-31T17:03:03.070944+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29a5b488ba8a089b",
+   "measured_at": "2026-12-31T17:03:03.070946+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29a5b488ba8a089b",
+   "measured_at": "2026-12-31T17:03:03.070947+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29a5b488ba8a089b",
+   "measured_at": "2026-12-31T17:03:03.070949+00:00",
+   "topic": "matchup.22",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8e6c3e46a2dcafed",
+   "measured_at": "2026-12-31T17:03:03.070950+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8e6c3e46a2dcafed",
+   "measured_at": "2026-12-31T17:03:03.070952+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8e6c3e46a2dcafed",
+   "measured_at": "2026-12-31T17:03:03.070953+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8e6c3e46a2dcafed",
+   "measured_at": "2026-12-31T17:03:03.070955+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f9db99fd3a59653c",
+   "measured_at": "2026-12-31T17:03:03.070956+00:00",
+   "topic": "matchup.27",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f9db99fd3a59653c",
+   "measured_at": "2026-12-31T17:03:03.070958+00:00",
+   "topic": "matchup.27",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f9db99fd3a59653c",
+   "measured_at": "2026-12-31T17:03:03.070959+00:00",
+   "topic": "matchup.27",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f9db99fd3a59653c",
+   "measured_at": "2026-12-31T17:03:03.070960+00:00",
+   "topic": "matchup.27",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "841f68233b423ba3",
+   "measured_at": "2026-12-31T17:03:03.070962+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "841f68233b423ba3",
+   "measured_at": "2026-12-31T17:03:03.070963+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "841f68233b423ba3",
+   "measured_at": "2026-12-31T17:03:03.070964+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "841f68233b423ba3",
+   "measured_at": "2026-12-31T17:03:03.070966+00:00",
+   "topic": "matchup.26",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad14707b7d7262d1",
+   "measured_at": "2026-12-31T17:03:03.070967+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad14707b7d7262d1",
+   "measured_at": "2026-12-31T17:03:03.070970+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad14707b7d7262d1",
+   "measured_at": "2026-12-31T17:03:03.070972+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad14707b7d7262d1",
+   "measured_at": "2026-12-31T17:03:03.070973+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5deabfa2178164c1",
+   "measured_at": "2026-12-31T17:03:03.070974+00:00",
+   "topic": "matchup.30",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5deabfa2178164c1",
+   "measured_at": "2026-12-31T17:03:03.070976+00:00",
+   "topic": "matchup.30",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5deabfa2178164c1",
+   "measured_at": "2026-12-31T17:03:03.070977+00:00",
+   "topic": "matchup.30",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5deabfa2178164c1",
+   "measured_at": "2026-12-31T17:03:03.070979+00:00",
+   "topic": "matchup.30",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "95f8a5d4d1fd6813",
+   "measured_at": "2026-12-31T17:03:03.070980+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "95f8a5d4d1fd6813",
+   "measured_at": "2026-12-31T17:03:03.070982+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "95f8a5d4d1fd6813",
+   "measured_at": "2026-12-31T17:03:03.070983+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "95f8a5d4d1fd6813",
+   "measured_at": "2026-12-31T17:03:03.070998+00:00",
+   "topic": "matchup.29",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08b503a97a9d6221",
+   "measured_at": "2026-12-31T17:03:03.071001+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08b503a97a9d6221",
+   "measured_at": "2026-12-31T17:03:03.071003+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08b503a97a9d6221",
+   "measured_at": "2026-12-31T17:03:03.071006+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "08b503a97a9d6221",
+   "measured_at": "2026-12-31T17:03:03.071009+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1059f3bc6f02635d",
+   "measured_at": "2026-12-31T17:03:03.071011+00:00",
+   "topic": "matchup.33",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1059f3bc6f02635d",
+   "measured_at": "2026-12-31T17:03:03.071012+00:00",
+   "topic": "matchup.33",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1059f3bc6f02635d",
+   "measured_at": "2026-12-31T17:03:03.071014+00:00",
+   "topic": "matchup.33",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1059f3bc6f02635d",
+   "measured_at": "2026-12-31T17:03:03.071015+00:00",
+   "topic": "matchup.33",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e98f50161bf8053e",
+   "measured_at": "2026-12-31T17:03:03.071017+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e98f50161bf8053e",
+   "measured_at": "2026-12-31T17:03:03.071018+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e98f50161bf8053e",
+   "measured_at": "2026-12-31T17:03:03.071020+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e98f50161bf8053e",
+   "measured_at": "2026-12-31T17:03:03.071021+00:00",
+   "topic": "matchup.32",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a299d3a595f134cd",
+   "measured_at": "2026-12-31T17:03:03.071022+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a299d3a595f134cd",
+   "measured_at": "2026-12-31T17:03:03.071024+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a299d3a595f134cd",
+   "measured_at": "2026-12-31T17:03:03.071025+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a299d3a595f134cd",
+   "measured_at": "2026-12-31T17:03:03.071027+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "87e47a7e54a5c954",
+   "measured_at": "2026-12-31T17:03:03.071029+00:00",
+   "topic": "matchup.36",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "87e47a7e54a5c954",
+   "measured_at": "2026-12-31T17:03:03.071031+00:00",
+   "topic": "matchup.36",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "87e47a7e54a5c954",
+   "measured_at": "2026-12-31T17:03:03.071034+00:00",
+   "topic": "matchup.36",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "87e47a7e54a5c954",
+   "measured_at": "2026-12-31T17:03:03.071035+00:00",
+   "topic": "matchup.36",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b40ffcf659320a4f",
+   "measured_at": "2026-12-31T17:03:03.071037+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b40ffcf659320a4f",
+   "measured_at": "2026-12-31T17:03:03.071038+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b40ffcf659320a4f",
+   "measured_at": "2026-12-31T17:03:03.071040+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b40ffcf659320a4f",
+   "measured_at": "2026-12-31T17:03:03.071041+00:00",
+   "topic": "matchup.35",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cfe716002905c962",
+   "measured_at": "2026-12-31T17:03:03.071042+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cfe716002905c962",
+   "measured_at": "2026-12-31T17:03:03.071044+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cfe716002905c962",
+   "measured_at": "2026-12-31T17:03:03.071045+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cfe716002905c962",
+   "measured_at": "2026-12-31T17:03:03.071047+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d36c189005daf779",
+   "measured_at": "2026-12-31T17:03:03.071048+00:00",
+   "topic": "matchup.39",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d36c189005daf779",
+   "measured_at": "2026-12-31T17:03:03.071049+00:00",
+   "topic": "matchup.39",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d36c189005daf779",
+   "measured_at": "2026-12-31T17:03:03.071051+00:00",
+   "topic": "matchup.39",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d36c189005daf779",
+   "measured_at": "2026-12-31T17:03:03.071054+00:00",
+   "topic": "matchup.39",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4f4a235f4ee4e45",
+   "measured_at": "2026-12-31T17:03:03.071055+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4f4a235f4ee4e45",
+   "measured_at": "2026-12-31T17:03:03.071056+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4f4a235f4ee4e45",
+   "measured_at": "2026-12-31T17:03:03.071058+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4f4a235f4ee4e45",
+   "measured_at": "2026-12-31T17:03:03.071059+00:00",
+   "topic": "matchup.38",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a824670d1c98c7ad",
+   "measured_at": "2026-12-31T17:03:03.071061+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a824670d1c98c7ad",
+   "measured_at": "2026-12-31T17:03:03.071062+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a824670d1c98c7ad",
+   "measured_at": "2026-12-31T17:03:03.071064+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a824670d1c98c7ad",
+   "measured_at": "2026-12-31T17:03:03.071065+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7699fd0d38dcbfb2",
+   "measured_at": "2026-12-31T17:03:03.071066+00:00",
+   "topic": "matchup.42",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7699fd0d38dcbfb2",
+   "measured_at": "2026-12-31T17:03:03.071068+00:00",
+   "topic": "matchup.42",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7699fd0d38dcbfb2",
+   "measured_at": "2026-12-31T17:03:03.071069+00:00",
+   "topic": "matchup.42",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7699fd0d38dcbfb2",
+   "measured_at": "2026-12-31T17:03:03.071071+00:00",
+   "topic": "matchup.42",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "354b92841429806f",
+   "measured_at": "2026-12-31T17:03:03.071072+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "354b92841429806f",
+   "measured_at": "2026-12-31T17:03:03.071074+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "354b92841429806f",
+   "measured_at": "2026-12-31T17:03:03.071075+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "354b92841429806f",
+   "measured_at": "2026-12-31T17:03:03.071076+00:00",
+   "topic": "matchup.41",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "358c2fbc1bc79978",
+   "measured_at": "2026-12-31T17:03:03.071078+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "358c2fbc1bc79978",
+   "measured_at": "2026-12-31T17:03:03.071079+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "358c2fbc1bc79978",
+   "measured_at": "2026-12-31T17:03:03.071081+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "358c2fbc1bc79978",
+   "measured_at": "2026-12-31T17:03:03.071082+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a88cc234b357d98e",
+   "measured_at": "2026-12-31T17:03:03.071083+00:00",
+   "topic": "matchup.45",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a88cc234b357d98e",
+   "measured_at": "2026-12-31T17:03:03.071085+00:00",
+   "topic": "matchup.45",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a88cc234b357d98e",
+   "measured_at": "2026-12-31T17:03:03.071086+00:00",
+   "topic": "matchup.45",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a88cc234b357d98e",
+   "measured_at": "2026-12-31T17:03:03.071088+00:00",
+   "topic": "matchup.45",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "c9d1d8b243aa2045",
+   "measured_at": "2026-12-31T17:03:03.071089+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "c9d1d8b243aa2045",
+   "measured_at": "2026-12-31T17:03:03.071090+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "c9d1d8b243aa2045",
+   "measured_at": "2026-12-31T17:03:03.071092+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "c9d1d8b243aa2045",
+   "measured_at": "2026-12-31T17:03:03.071093+00:00",
+   "topic": "matchup.44",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a7ea494a1dbbe3e4",
+   "measured_at": "2026-12-31T17:03:03.071095+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a7ea494a1dbbe3e4",
+   "measured_at": "2026-12-31T17:03:03.071096+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a7ea494a1dbbe3e4",
+   "measured_at": "2026-12-31T17:03:03.071098+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a7ea494a1dbbe3e4",
+   "measured_at": "2026-12-31T17:03:03.071099+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4dfbceb58ea1cc3",
+   "measured_at": "2026-12-31T17:03:03.071100+00:00",
+   "topic": "matchup.48",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4dfbceb58ea1cc3",
+   "measured_at": "2026-12-31T17:03:03.071102+00:00",
+   "topic": "matchup.48",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4dfbceb58ea1cc3",
+   "measured_at": "2026-12-31T17:03:03.071103+00:00",
+   "topic": "matchup.48",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f4dfbceb58ea1cc3",
+   "measured_at": "2026-12-31T17:03:03.071106+00:00",
+   "topic": "matchup.48",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04c879376571ff8c",
+   "measured_at": "2026-12-31T17:03:03.071107+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04c879376571ff8c",
+   "measured_at": "2026-12-31T17:03:03.071110+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04c879376571ff8c",
+   "measured_at": "2026-12-31T17:03:03.071112+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04c879376571ff8c",
+   "measured_at": "2026-12-31T17:03:03.071113+00:00",
+   "topic": "matchup.47",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "58a133b84216cba2",
+   "measured_at": "2026-12-31T17:03:03.071115+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "58a133b84216cba2",
+   "measured_at": "2026-12-31T17:03:03.071118+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "58a133b84216cba2",
+   "measured_at": "2026-12-31T17:03:03.071119+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "58a133b84216cba2",
+   "measured_at": "2026-12-31T17:03:03.071120+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f98eafe610e13226",
+   "measured_at": "2026-12-31T17:03:03.071122+00:00",
+   "topic": "matchup.51",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f98eafe610e13226",
+   "measured_at": "2026-12-31T17:03:03.071123+00:00",
+   "topic": "matchup.51",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f98eafe610e13226",
+   "measured_at": "2026-12-31T17:03:03.071125+00:00",
+   "topic": "matchup.51",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f98eafe610e13226",
+   "measured_at": "2026-12-31T17:03:03.071126+00:00",
+   "topic": "matchup.51",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b83c4f98bb9c7bff",
+   "measured_at": "2026-12-31T17:03:03.071127+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b83c4f98bb9c7bff",
+   "measured_at": "2026-12-31T17:03:03.071129+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b83c4f98bb9c7bff",
+   "measured_at": "2026-12-31T17:03:03.071130+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b83c4f98bb9c7bff",
+   "measured_at": "2026-12-31T17:03:03.071132+00:00",
+   "topic": "matchup.50",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd98bca287615dcb",
+   "measured_at": "2026-12-31T17:03:03.071133+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd98bca287615dcb",
+   "measured_at": "2026-12-31T17:03:03.071134+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd98bca287615dcb",
+   "measured_at": "2026-12-31T17:03:03.071136+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd98bca287615dcb",
+   "measured_at": "2026-12-31T17:03:03.071137+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7d24e98a3891d0eb",
+   "measured_at": "2026-12-31T17:03:03.071139+00:00",
+   "topic": "matchup.54",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7d24e98a3891d0eb",
+   "measured_at": "2026-12-31T17:03:03.071140+00:00",
+   "topic": "matchup.54",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7d24e98a3891d0eb",
+   "measured_at": "2026-12-31T17:03:03.071141+00:00",
+   "topic": "matchup.54",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7d24e98a3891d0eb",
+   "measured_at": "2026-12-31T17:03:03.071143+00:00",
+   "topic": "matchup.54",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a77a711c12e4691",
+   "measured_at": "2026-12-31T17:03:03.071144+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a77a711c12e4691",
+   "measured_at": "2026-12-31T17:03:03.071146+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a77a711c12e4691",
+   "measured_at": "2026-12-31T17:03:03.071147+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0a77a711c12e4691",
+   "measured_at": "2026-12-31T17:03:03.071148+00:00",
+   "topic": "matchup.53",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5e34a9b2d88d201c",
+   "measured_at": "2026-12-31T17:03:03.071150+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5e34a9b2d88d201c",
+   "measured_at": "2026-12-31T17:03:03.071151+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5e34a9b2d88d201c",
+   "measured_at": "2026-12-31T17:03:03.071153+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5e34a9b2d88d201c",
+   "measured_at": "2026-12-31T17:03:03.071154+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "be1308e76fe763c7",
+   "measured_at": "2026-12-31T17:03:03.071155+00:00",
+   "topic": "matchup.57",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "be1308e76fe763c7",
+   "measured_at": "2026-12-31T17:03:03.071162+00:00",
+   "topic": "matchup.57",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "be1308e76fe763c7",
+   "measured_at": "2026-12-31T17:03:03.071163+00:00",
+   "topic": "matchup.57",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "be1308e76fe763c7",
+   "measured_at": "2026-12-31T17:03:03.071165+00:00",
+   "topic": "matchup.57",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a0845ec5846cf78c",
+   "measured_at": "2026-12-31T17:03:03.071166+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a0845ec5846cf78c",
+   "measured_at": "2026-12-31T17:03:03.071167+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a0845ec5846cf78c",
+   "measured_at": "2026-12-31T17:03:03.071169+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a0845ec5846cf78c",
+   "measured_at": "2026-12-31T17:03:03.071170+00:00",
+   "topic": "matchup.56",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f234ce2ed250fd7f",
+   "measured_at": "2026-12-31T17:03:03.071172+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f234ce2ed250fd7f",
+   "measured_at": "2026-12-31T17:03:03.071173+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f234ce2ed250fd7f",
+   "measured_at": "2026-12-31T17:03:03.071175+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f234ce2ed250fd7f",
+   "measured_at": "2026-12-31T17:03:03.071176+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec330689e1c5e1ce",
+   "measured_at": "2026-12-31T17:03:03.071177+00:00",
+   "topic": "matchup.60",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec330689e1c5e1ce",
+   "measured_at": "2026-12-31T17:03:03.071179+00:00",
+   "topic": "matchup.60",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec330689e1c5e1ce",
+   "measured_at": "2026-12-31T17:03:03.071180+00:00",
+   "topic": "matchup.60",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec330689e1c5e1ce",
+   "measured_at": "2026-12-31T17:03:03.071182+00:00",
+   "topic": "matchup.60",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "126f12f84801f5cd",
+   "measured_at": "2026-12-31T17:03:03.071185+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "126f12f84801f5cd",
+   "measured_at": "2026-12-31T17:03:03.071186+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "126f12f84801f5cd",
+   "measured_at": "2026-12-31T17:03:03.071187+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "126f12f84801f5cd",
+   "measured_at": "2026-12-31T17:03:03.071189+00:00",
+   "topic": "matchup.59",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "52c1307a9783d79a",
+   "measured_at": "2026-12-31T17:03:03.071190+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "52c1307a9783d79a",
+   "measured_at": "2026-12-31T17:03:03.071193+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "52c1307a9783d79a",
+   "measured_at": "2026-12-31T17:03:03.071195+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "52c1307a9783d79a",
+   "measured_at": "2026-12-31T17:03:03.071196+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "862dcfa9b00fef8e",
+   "measured_at": "2026-12-31T17:03:03.071198+00:00",
+   "topic": "matchup.63",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "862dcfa9b00fef8e",
+   "measured_at": "2026-12-31T17:03:03.071199+00:00",
+   "topic": "matchup.63",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "862dcfa9b00fef8e",
+   "measured_at": "2026-12-31T17:03:03.071200+00:00",
+   "topic": "matchup.63",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "862dcfa9b00fef8e",
+   "measured_at": "2026-12-31T17:03:03.071202+00:00",
+   "topic": "matchup.63",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b455d33e8316ac6",
+   "measured_at": "2026-12-31T17:03:03.071203+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b455d33e8316ac6",
+   "measured_at": "2026-12-31T17:03:03.071205+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b455d33e8316ac6",
+   "measured_at": "2026-12-31T17:03:03.071206+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b455d33e8316ac6",
+   "measured_at": "2026-12-31T17:03:03.071209+00:00",
+   "topic": "matchup.62",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9ed2f3392467a9e7",
+   "measured_at": "2026-12-31T17:03:03.071210+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9ed2f3392467a9e7",
+   "measured_at": "2026-12-31T17:03:03.071212+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9ed2f3392467a9e7",
+   "measured_at": "2026-12-31T17:03:03.071213+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9ed2f3392467a9e7",
+   "measured_at": "2026-12-31T17:03:03.071215+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d2af6e058a43bf84",
+   "measured_at": "2026-12-31T17:03:03.071216+00:00",
+   "topic": "matchup.66",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d2af6e058a43bf84",
+   "measured_at": "2026-12-31T17:03:03.071217+00:00",
+   "topic": "matchup.66",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d2af6e058a43bf84",
+   "measured_at": "2026-12-31T17:03:03.071219+00:00",
+   "topic": "matchup.66",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d2af6e058a43bf84",
+   "measured_at": "2026-12-31T17:03:03.071220+00:00",
+   "topic": "matchup.66",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb977e74412051ca",
+   "measured_at": "2026-12-31T17:03:03.071222+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb977e74412051ca",
+   "measured_at": "2026-12-31T17:03:03.071223+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb977e74412051ca",
+   "measured_at": "2026-12-31T17:03:03.071224+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb977e74412051ca",
+   "measured_at": "2026-12-31T17:03:03.071226+00:00",
+   "topic": "matchup.65",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ed477f8b10aa6587",
+   "measured_at": "2026-12-31T17:03:03.071227+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ed477f8b10aa6587",
+   "measured_at": "2026-12-31T17:03:03.071229+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ed477f8b10aa6587",
+   "measured_at": "2026-12-31T17:03:03.071230+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ed477f8b10aa6587",
+   "measured_at": "2026-12-31T17:03:03.071231+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9120369b1547332e",
+   "measured_at": "2026-12-31T17:03:03.071233+00:00",
+   "topic": "matchup.69",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9120369b1547332e",
+   "measured_at": "2026-12-31T17:03:03.071234+00:00",
+   "topic": "matchup.69",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9120369b1547332e",
+   "measured_at": "2026-12-31T17:03:03.071236+00:00",
+   "topic": "matchup.69",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9120369b1547332e",
+   "measured_at": "2026-12-31T17:03:03.071237+00:00",
+   "topic": "matchup.69",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6cd2a0b62aff6ca9",
+   "measured_at": "2026-12-31T17:03:03.071238+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6cd2a0b62aff6ca9",
+   "measured_at": "2026-12-31T17:03:03.071240+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6cd2a0b62aff6ca9",
+   "measured_at": "2026-12-31T17:03:03.071241+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6cd2a0b62aff6ca9",
+   "measured_at": "2026-12-31T17:03:03.071243+00:00",
+   "topic": "matchup.68",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ee63041c0960fea",
+   "measured_at": "2026-12-31T17:03:03.071244+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ee63041c0960fea",
+   "measured_at": "2026-12-31T17:03:03.071245+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ee63041c0960fea",
+   "measured_at": "2026-12-31T17:03:03.071247+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "5ee63041c0960fea",
+   "measured_at": "2026-12-31T17:03:03.071250+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ef005807c8b71cf",
+   "measured_at": "2026-12-31T17:03:03.071251+00:00",
+   "topic": "matchup.72",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ef005807c8b71cf",
+   "measured_at": "2026-12-31T17:03:03.071253+00:00",
+   "topic": "matchup.72",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ef005807c8b71cf",
+   "measured_at": "2026-12-31T17:03:03.071254+00:00",
+   "topic": "matchup.72",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7ef005807c8b71cf",
+   "measured_at": "2026-12-31T17:03:03.071255+00:00",
+   "topic": "matchup.72",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a610dae1779df519",
+   "measured_at": "2026-12-31T17:03:03.071257+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a610dae1779df519",
+   "measured_at": "2026-12-31T17:03:03.071258+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a610dae1779df519",
+   "measured_at": "2026-12-31T17:03:03.071260+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a610dae1779df519",
+   "measured_at": "2026-12-31T17:03:03.071261+00:00",
+   "topic": "matchup.71",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1f17fd78797b5e45",
+   "measured_at": "2026-12-31T17:03:03.071262+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1f17fd78797b5e45",
+   "measured_at": "2026-12-31T17:03:03.071264+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1f17fd78797b5e45",
+   "measured_at": "2026-12-31T17:03:03.071265+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1f17fd78797b5e45",
+   "measured_at": "2026-12-31T17:03:03.071268+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b97ac25755ebb363",
+   "measured_at": "2026-12-31T17:03:03.071269+00:00",
+   "topic": "matchup.75",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b97ac25755ebb363",
+   "measured_at": "2026-12-31T17:03:03.071271+00:00",
+   "topic": "matchup.75",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b97ac25755ebb363",
+   "measured_at": "2026-12-31T17:03:03.071272+00:00",
+   "topic": "matchup.75",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b97ac25755ebb363",
+   "measured_at": "2026-12-31T17:03:03.071274+00:00",
+   "topic": "matchup.75",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ee00d36592e81bd",
+   "measured_at": "2026-12-31T17:03:03.071275+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ee00d36592e81bd",
+   "measured_at": "2026-12-31T17:03:03.071277+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ee00d36592e81bd",
+   "measured_at": "2026-12-31T17:03:03.071278+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "3ee00d36592e81bd",
+   "measured_at": "2026-12-31T17:03:03.071279+00:00",
+   "topic": "matchup.74",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a15abb061b396d69",
+   "measured_at": "2026-12-31T17:03:03.071281+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a15abb061b396d69",
+   "measured_at": "2026-12-31T17:03:03.071282+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a15abb061b396d69",
+   "measured_at": "2026-12-31T17:03:03.071284+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "a15abb061b396d69",
+   "measured_at": "2026-12-31T17:03:03.071285+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad8198bf07f90ef3",
+   "measured_at": "2026-12-31T17:03:03.071286+00:00",
+   "topic": "matchup.78",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad8198bf07f90ef3",
+   "measured_at": "2026-12-31T17:03:03.071288+00:00",
+   "topic": "matchup.78",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad8198bf07f90ef3",
+   "measured_at": "2026-12-31T17:03:03.071289+00:00",
+   "topic": "matchup.78",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ad8198bf07f90ef3",
+   "measured_at": "2026-12-31T17:03:03.071292+00:00",
+   "topic": "matchup.78",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec574e5887e36e28",
+   "measured_at": "2026-12-31T17:03:03.071294+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec574e5887e36e28",
+   "measured_at": "2026-12-31T17:03:03.071295+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec574e5887e36e28",
+   "measured_at": "2026-12-31T17:03:03.071318+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ec574e5887e36e28",
+   "measured_at": "2026-12-31T17:03:03.071320+00:00",
+   "topic": "matchup.77",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "085abbf9977bb0f9",
+   "measured_at": "2026-12-31T17:03:03.071321+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "085abbf9977bb0f9",
+   "measured_at": "2026-12-31T17:03:03.071322+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "085abbf9977bb0f9",
+   "measured_at": "2026-12-31T17:03:03.071324+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "085abbf9977bb0f9",
+   "measured_at": "2026-12-31T17:03:03.071327+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fee376f939b86181",
+   "measured_at": "2026-12-31T17:03:03.071328+00:00",
+   "topic": "matchup.81",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fee376f939b86181",
+   "measured_at": "2026-12-31T17:03:03.071330+00:00",
+   "topic": "matchup.81",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fee376f939b86181",
+   "measured_at": "2026-12-31T17:03:03.071331+00:00",
+   "topic": "matchup.81",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fee376f939b86181",
+   "measured_at": "2026-12-31T17:03:03.071332+00:00",
+   "topic": "matchup.81",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d91b87123aedeceb",
+   "measured_at": "2026-12-31T17:03:03.071334+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d91b87123aedeceb",
+   "measured_at": "2026-12-31T17:03:03.071337+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d91b87123aedeceb",
+   "measured_at": "2026-12-31T17:03:03.071338+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d91b87123aedeceb",
+   "measured_at": "2026-12-31T17:03:03.071339+00:00",
+   "topic": "matchup.80",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e7ac3feab58bb0b4",
+   "measured_at": "2026-12-31T17:03:03.071341+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e7ac3feab58bb0b4",
+   "measured_at": "2026-12-31T17:03:03.071342+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e7ac3feab58bb0b4",
+   "measured_at": "2026-12-31T17:03:03.071344+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e7ac3feab58bb0b4",
+   "measured_at": "2026-12-31T17:03:03.071345+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "239fd0c2eabd00ba",
+   "measured_at": "2026-12-31T17:03:03.071346+00:00",
+   "topic": "matchup.84",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "239fd0c2eabd00ba",
+   "measured_at": "2026-12-31T17:03:03.071348+00:00",
+   "topic": "matchup.84",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "239fd0c2eabd00ba",
+   "measured_at": "2026-12-31T17:03:03.071349+00:00",
+   "topic": "matchup.84",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "239fd0c2eabd00ba",
+   "measured_at": "2026-12-31T17:03:03.071351+00:00",
+   "topic": "matchup.84",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ff04142718abd3f9",
+   "measured_at": "2026-12-31T17:03:03.071352+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ff04142718abd3f9",
+   "measured_at": "2026-12-31T17:03:03.071353+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ff04142718abd3f9",
+   "measured_at": "2026-12-31T17:03:03.071355+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ff04142718abd3f9",
+   "measured_at": "2026-12-31T17:03:03.071356+00:00",
+   "topic": "matchup.83",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04e31bccff1d82e0",
+   "measured_at": "2026-12-31T17:03:03.071358+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04e31bccff1d82e0",
+   "measured_at": "2026-12-31T17:03:03.071359+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04e31bccff1d82e0",
+   "measured_at": "2026-12-31T17:03:03.071360+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "04e31bccff1d82e0",
+   "measured_at": "2026-12-31T17:03:03.071362+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6b9815b15c0ec51e",
+   "measured_at": "2026-12-31T17:03:03.071363+00:00",
+   "topic": "matchup.87",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6b9815b15c0ec51e",
+   "measured_at": "2026-12-31T17:03:03.071365+00:00",
+   "topic": "matchup.87",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6b9815b15c0ec51e",
+   "measured_at": "2026-12-31T17:03:03.071367+00:00",
+   "topic": "matchup.87",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6b9815b15c0ec51e",
+   "measured_at": "2026-12-31T17:03:03.071369+00:00",
+   "topic": "matchup.87",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "83a284e3d3c6bc57",
+   "measured_at": "2026-12-31T17:03:03.071370+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "83a284e3d3c6bc57",
+   "measured_at": "2026-12-31T17:03:03.071372+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "83a284e3d3c6bc57",
+   "measured_at": "2026-12-31T17:03:03.071373+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "83a284e3d3c6bc57",
+   "measured_at": "2026-12-31T17:03:03.071374+00:00",
+   "topic": "matchup.86",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4f2d91285ee1051b",
+   "measured_at": "2026-12-31T17:03:03.071376+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4f2d91285ee1051b",
+   "measured_at": "2026-12-31T17:03:03.071377+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4f2d91285ee1051b",
+   "measured_at": "2026-12-31T17:03:03.071379+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4f2d91285ee1051b",
+   "measured_at": "2026-12-31T17:03:03.071380+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "96b28c0533537b74",
+   "measured_at": "2026-12-31T17:03:03.071381+00:00",
+   "topic": "matchup.90",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "96b28c0533537b74",
+   "measured_at": "2026-12-31T17:03:03.071383+00:00",
+   "topic": "matchup.90",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "96b28c0533537b74",
+   "measured_at": "2026-12-31T17:03:03.071384+00:00",
+   "topic": "matchup.90",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "96b28c0533537b74",
+   "measured_at": "2026-12-31T17:03:03.071386+00:00",
+   "topic": "matchup.90",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "206165a3408c395f",
+   "measured_at": "2026-12-31T17:03:03.071387+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "206165a3408c395f",
+   "measured_at": "2026-12-31T17:03:03.071388+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "206165a3408c395f",
+   "measured_at": "2026-12-31T17:03:03.071390+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "206165a3408c395f",
+   "measured_at": "2026-12-31T17:03:03.071391+00:00",
+   "topic": "matchup.89",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ba3f24489c5c57f3",
+   "measured_at": "2026-12-31T17:03:03.071393+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ba3f24489c5c57f3",
+   "measured_at": "2026-12-31T17:03:03.071394+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ba3f24489c5c57f3",
+   "measured_at": "2026-12-31T17:03:03.071395+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "ba3f24489c5c57f3",
+   "measured_at": "2026-12-31T17:03:03.071398+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69434ccd6a18edd0",
+   "measured_at": "2026-12-31T17:03:03.071400+00:00",
+   "topic": "matchup.93",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69434ccd6a18edd0",
+   "measured_at": "2026-12-31T17:03:03.071401+00:00",
+   "topic": "matchup.93",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69434ccd6a18edd0",
+   "measured_at": "2026-12-31T17:03:03.071402+00:00",
+   "topic": "matchup.93",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69434ccd6a18edd0",
+   "measured_at": "2026-12-31T17:03:03.071404+00:00",
+   "topic": "matchup.93",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d51677ea54c4d024",
+   "measured_at": "2026-12-31T17:03:03.071405+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d51677ea54c4d024",
+   "measured_at": "2026-12-31T17:03:03.071407+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d51677ea54c4d024",
+   "measured_at": "2026-12-31T17:03:03.071408+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d51677ea54c4d024",
+   "measured_at": "2026-12-31T17:03:03.071409+00:00",
+   "topic": "matchup.92",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7eee715e40c2a921",
+   "measured_at": "2026-12-31T17:03:03.071411+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7eee715e40c2a921",
+   "measured_at": "2026-12-31T17:03:03.071412+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7eee715e40c2a921",
+   "measured_at": "2026-12-31T17:03:03.071414+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7eee715e40c2a921",
+   "measured_at": "2026-12-31T17:03:03.071415+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bed64002747c27af",
+   "measured_at": "2026-12-31T17:03:03.071416+00:00",
+   "topic": "matchup.96",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bed64002747c27af",
+   "measured_at": "2026-12-31T17:03:03.071418+00:00",
+   "topic": "matchup.96",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bed64002747c27af",
+   "measured_at": "2026-12-31T17:03:03.071421+00:00",
+   "topic": "matchup.96",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bed64002747c27af",
+   "measured_at": "2026-12-31T17:03:03.071422+00:00",
+   "topic": "matchup.96",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "65292bc2ff976c2f",
+   "measured_at": "2026-12-31T17:03:03.071424+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "65292bc2ff976c2f",
+   "measured_at": "2026-12-31T17:03:03.071425+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "65292bc2ff976c2f",
+   "measured_at": "2026-12-31T17:03:03.071426+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "65292bc2ff976c2f",
+   "measured_at": "2026-12-31T17:03:03.071428+00:00",
+   "topic": "matchup.95",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e42464449149dc66",
+   "measured_at": "2026-12-31T17:03:03.071429+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e42464449149dc66",
+   "measured_at": "2026-12-31T17:03:03.071430+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e42464449149dc66",
+   "measured_at": "2026-12-31T17:03:03.071432+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e42464449149dc66",
+   "measured_at": "2026-12-31T17:03:03.071433+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9794c06658a351ec",
+   "measured_at": "2026-12-31T17:03:03.071435+00:00",
+   "topic": "matchup.99",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9794c06658a351ec",
+   "measured_at": "2026-12-31T17:03:03.071436+00:00",
+   "topic": "matchup.99",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9794c06658a351ec",
+   "measured_at": "2026-12-31T17:03:03.071438+00:00",
+   "topic": "matchup.99",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "9794c06658a351ec",
+   "measured_at": "2026-12-31T17:03:03.071440+00:00",
+   "topic": "matchup.99",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69cc724f41e278d0",
+   "measured_at": "2026-12-31T17:03:03.071442+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69cc724f41e278d0",
+   "measured_at": "2026-12-31T17:03:03.071445+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69cc724f41e278d0",
+   "measured_at": "2026-12-31T17:03:03.071446+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "69cc724f41e278d0",
+   "measured_at": "2026-12-31T17:03:03.071447+00:00",
+   "topic": "matchup.98",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2e13a7809e48ef56",
+   "measured_at": "2026-12-31T17:03:03.071449+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2e13a7809e48ef56",
+   "measured_at": "2026-12-31T17:03:03.071450+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2e13a7809e48ef56",
+   "measured_at": "2026-12-31T17:03:03.071452+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2e13a7809e48ef56",
+   "measured_at": "2026-12-31T17:03:03.071453+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8c459746a1948aba",
+   "measured_at": "2026-12-31T17:03:03.071454+00:00",
+   "topic": "matchup.102",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8c459746a1948aba",
+   "measured_at": "2026-12-31T17:03:03.071456+00:00",
+   "topic": "matchup.102",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8c459746a1948aba",
+   "measured_at": "2026-12-31T17:03:03.071457+00:00",
+   "topic": "matchup.102",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8c459746a1948aba",
+   "measured_at": "2026-12-31T17:03:03.071459+00:00",
+   "topic": "matchup.102",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "81b20036329ee258",
+   "measured_at": "2026-12-31T17:03:03.071460+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "81b20036329ee258",
+   "measured_at": "2026-12-31T17:03:03.071461+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "81b20036329ee258",
+   "measured_at": "2026-12-31T17:03:03.071464+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "81b20036329ee258",
+   "measured_at": "2026-12-31T17:03:03.071466+00:00",
+   "topic": "matchup.101",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dbd9df699d766bb1",
+   "measured_at": "2026-12-31T17:03:03.071467+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dbd9df699d766bb1",
+   "measured_at": "2026-12-31T17:03:03.071468+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dbd9df699d766bb1",
+   "measured_at": "2026-12-31T17:03:03.071470+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dbd9df699d766bb1",
+   "measured_at": "2026-12-31T17:03:03.071471+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51b154d12b9bed19",
+   "measured_at": "2026-12-31T17:03:03.071473+00:00",
+   "topic": "matchup.105",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51b154d12b9bed19",
+   "measured_at": "2026-12-31T17:03:03.071474+00:00",
+   "topic": "matchup.105",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51b154d12b9bed19",
+   "measured_at": "2026-12-31T17:03:03.071475+00:00",
+   "topic": "matchup.105",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51b154d12b9bed19",
+   "measured_at": "2026-12-31T17:03:03.071477+00:00",
+   "topic": "matchup.105",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "94ca27c29cdc2d6a",
+   "measured_at": "2026-12-31T17:03:03.071478+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "94ca27c29cdc2d6a",
+   "measured_at": "2026-12-31T17:03:03.071479+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "94ca27c29cdc2d6a",
+   "measured_at": "2026-12-31T17:03:03.071481+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "94ca27c29cdc2d6a",
+   "measured_at": "2026-12-31T17:03:03.071482+00:00",
+   "topic": "matchup.104",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29e6db5ce79dad69",
+   "measured_at": "2026-12-31T17:03:03.071484+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29e6db5ce79dad69",
+   "measured_at": "2026-12-31T17:03:03.071485+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29e6db5ce79dad69",
+   "measured_at": "2026-12-31T17:03:03.071486+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "29e6db5ce79dad69",
+   "measured_at": "2026-12-31T17:03:03.071488+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e4491db034d88410",
+   "measured_at": "2026-12-31T17:03:03.071489+00:00",
+   "topic": "matchup.108",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e4491db034d88410",
+   "measured_at": "2026-12-31T17:03:03.071491+00:00",
+   "topic": "matchup.108",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e4491db034d88410",
+   "measured_at": "2026-12-31T17:03:03.071492+00:00",
+   "topic": "matchup.108",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e4491db034d88410",
+   "measured_at": "2026-12-31T17:03:03.071493+00:00",
+   "topic": "matchup.108",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bceefd334aa773d7",
+   "measured_at": "2026-12-31T17:03:03.071495+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bceefd334aa773d7",
+   "measured_at": "2026-12-31T17:03:03.071496+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bceefd334aa773d7",
+   "measured_at": "2026-12-31T17:03:03.071498+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bceefd334aa773d7",
+   "measured_at": "2026-12-31T17:03:03.071499+00:00",
+   "topic": "matchup.107",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fcd5cb9d73476d6b",
+   "measured_at": "2026-12-31T17:03:03.071500+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fcd5cb9d73476d6b",
+   "measured_at": "2026-12-31T17:03:03.071502+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fcd5cb9d73476d6b",
+   "measured_at": "2026-12-31T17:03:03.071503+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fcd5cb9d73476d6b",
+   "measured_at": "2026-12-31T17:03:03.071504+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "44c1010d3ddd0cc5",
+   "measured_at": "2026-12-31T17:03:03.071506+00:00",
+   "topic": "matchup.111",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "44c1010d3ddd0cc5",
+   "measured_at": "2026-12-31T17:03:03.071507+00:00",
+   "topic": "matchup.111",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "44c1010d3ddd0cc5",
+   "measured_at": "2026-12-31T17:03:03.071509+00:00",
+   "topic": "matchup.111",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "44c1010d3ddd0cc5",
+   "measured_at": "2026-12-31T17:03:03.071510+00:00",
+   "topic": "matchup.111",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51c612a5a6dfe720",
+   "measured_at": "2026-12-31T17:03:03.071511+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51c612a5a6dfe720",
+   "measured_at": "2026-12-31T17:03:03.071513+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51c612a5a6dfe720",
+   "measured_at": "2026-12-31T17:03:03.071516+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "51c612a5a6dfe720",
+   "measured_at": "2026-12-31T17:03:03.071517+00:00",
+   "topic": "matchup.110",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "33908777469d8be9",
+   "measured_at": "2026-12-31T17:03:03.071518+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "33908777469d8be9",
+   "measured_at": "2026-12-31T17:03:03.071521+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "33908777469d8be9",
+   "measured_at": "2026-12-31T17:03:03.071523+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "33908777469d8be9",
+   "measured_at": "2026-12-31T17:03:03.071524+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dd0eb5eaee704d96",
+   "measured_at": "2026-12-31T17:03:03.071526+00:00",
+   "topic": "matchup.114",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dd0eb5eaee704d96",
+   "measured_at": "2026-12-31T17:03:03.071529+00:00",
+   "topic": "matchup.114",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dd0eb5eaee704d96",
+   "measured_at": "2026-12-31T17:03:03.071530+00:00",
+   "topic": "matchup.114",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "dd0eb5eaee704d96",
+   "measured_at": "2026-12-31T17:03:03.071531+00:00",
+   "topic": "matchup.114",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f3752136e8cad2e7",
+   "measured_at": "2026-12-31T17:03:03.071533+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f3752136e8cad2e7",
+   "measured_at": "2026-12-31T17:03:03.071534+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f3752136e8cad2e7",
+   "measured_at": "2026-12-31T17:03:03.071535+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "f3752136e8cad2e7",
+   "measured_at": "2026-12-31T17:03:03.071537+00:00",
+   "topic": "matchup.113",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "723c014256ca48ed",
+   "measured_at": "2026-12-31T17:03:03.071538+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "723c014256ca48ed",
+   "measured_at": "2026-12-31T17:03:03.071540+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "723c014256ca48ed",
+   "measured_at": "2026-12-31T17:03:03.071541+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "723c014256ca48ed",
+   "measured_at": "2026-12-31T17:03:03.071542+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eb065a2b0bb11847",
+   "measured_at": "2026-12-31T17:03:03.071544+00:00",
+   "topic": "matchup.121",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eb065a2b0bb11847",
+   "measured_at": "2026-12-31T17:03:03.071545+00:00",
+   "topic": "matchup.121",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eb065a2b0bb11847",
+   "measured_at": "2026-12-31T17:03:03.071547+00:00",
+   "topic": "matchup.121",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eb065a2b0bb11847",
+   "measured_at": "2026-12-31T17:03:03.071548+00:00",
+   "topic": "matchup.121",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "265c47a2362de024",
+   "measured_at": "2026-12-31T17:03:03.071549+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "265c47a2362de024",
+   "measured_at": "2026-12-31T17:03:03.071551+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "265c47a2362de024",
+   "measured_at": "2026-12-31T17:03:03.071552+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "265c47a2362de024",
+   "measured_at": "2026-12-31T17:03:03.071554+00:00",
+   "topic": "matchup.120",
+   "variant": "data-led"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "aac53c2d8e9dd590",
+   "measured_at": "2026-12-31T17:03:03.071555+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "aac53c2d8e9dd590",
+   "measured_at": "2026-12-31T17:03:03.071556+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "aac53c2d8e9dd590",
+   "measured_at": "2026-12-31T17:03:03.071558+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "aac53c2d8e9dd590",
+   "measured_at": "2026-12-31T17:03:03.071559+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "793dc4c452f58233",
+   "measured_at": "2026-12-31T17:03:03.071560+00:00",
+   "topic": "matchup.128",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "793dc4c452f58233",
+   "measured_at": "2026-12-31T17:03:03.071562+00:00",
+   "topic": "matchup.128",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "793dc4c452f58233",
+   "measured_at": "2026-12-31T17:03:03.071563+00:00",
+   "topic": "matchup.128",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "793dc4c452f58233",
+   "measured_at": "2026-12-31T17:03:03.071565+00:00",
+   "topic": "matchup.128",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "601ab9008a56b7b9",
+   "measured_at": "2026-12-31T17:03:03.071567+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "601ab9008a56b7b9",
+   "measured_at": "2026-12-31T17:03:03.071569+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "601ab9008a56b7b9",
+   "measured_at": "2026-12-31T17:03:03.071570+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "601ab9008a56b7b9",
+   "measured_at": "2026-12-31T17:03:03.071572+00:00",
+   "topic": "matchup.126",
+   "variant": "hook-first"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b29c8ac738383495",
+   "measured_at": "2026-12-31T17:03:03.071573+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b29c8ac738383495",
+   "measured_at": "2026-12-31T17:03:03.071574+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b29c8ac738383495",
+   "measured_at": "2026-12-31T17:03:03.071576+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "b29c8ac738383495",
+   "measured_at": "2026-12-31T17:03:03.071577+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "64cfb4c76a6bc232",
+   "measured_at": "2026-12-31T17:03:03.071579+00:00",
+   "topic": "matchup.135",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "64cfb4c76a6bc232",
+   "measured_at": "2026-12-31T17:03:03.071580+00:00",
+   "topic": "matchup.135",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "64cfb4c76a6bc232",
+   "measured_at": "2026-12-31T17:03:03.071581+00:00",
+   "topic": "matchup.135",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "64cfb4c76a6bc232",
+   "measured_at": "2026-12-31T17:03:03.071583+00:00",
+   "topic": "matchup.135",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb0d022c7a82110e",
+   "measured_at": "2026-12-31T17:03:03.071584+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb0d022c7a82110e",
+   "measured_at": "2026-12-31T17:03:03.071586+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb0d022c7a82110e",
+   "measured_at": "2026-12-31T17:03:03.071587+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "fb0d022c7a82110e",
+   "measured_at": "2026-12-31T17:03:03.071590+00:00",
+   "topic": "matchup.131",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "84edceec95005ed4",
+   "measured_at": "2026-12-31T17:03:03.071591+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "84edceec95005ed4",
+   "measured_at": "2026-12-31T17:03:03.071593+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "84edceec95005ed4",
+   "measured_at": "2026-12-31T17:03:03.071594+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "84edceec95005ed4",
+   "measured_at": "2026-12-31T17:03:03.071597+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd2fed901b35087f",
+   "measured_at": "2026-12-31T17:03:03.071598+00:00",
+   "topic": "matchup.138",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd2fed901b35087f",
+   "measured_at": "2026-12-31T17:03:03.071600+00:00",
+   "topic": "matchup.138",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd2fed901b35087f",
+   "measured_at": "2026-12-31T17:03:03.071601+00:00",
+   "topic": "matchup.138",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "bd2fed901b35087f",
+   "measured_at": "2026-12-31T17:03:03.071603+00:00",
+   "topic": "matchup.138",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4df5bc5088b49bef",
+   "measured_at": "2026-12-31T17:03:03.071604+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4df5bc5088b49bef",
+   "measured_at": "2026-12-31T17:03:03.071605+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4df5bc5088b49bef",
+   "measured_at": "2026-12-31T17:03:03.071607+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4df5bc5088b49bef",
+   "measured_at": "2026-12-31T17:03:03.071608+00:00",
+   "topic": "matchup.137",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b0f3d8b02f81d7b",
+   "measured_at": "2026-12-31T17:03:03.071609+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b0f3d8b02f81d7b",
+   "measured_at": "2026-12-31T17:03:03.071611+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b0f3d8b02f81d7b",
+   "measured_at": "2026-12-31T17:03:03.071614+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b0f3d8b02f81d7b",
+   "measured_at": "2026-12-31T17:03:03.071615+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07303b1ddda3ffff",
+   "measured_at": "2026-12-31T17:03:03.071616+00:00",
+   "topic": "guide.1",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07303b1ddda3ffff",
+   "measured_at": "2026-12-31T17:03:03.071620+00:00",
+   "topic": "guide.1",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07303b1ddda3ffff",
+   "measured_at": "2026-12-31T17:03:03.071621+00:00",
+   "topic": "guide.1",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "07303b1ddda3ffff",
+   "measured_at": "2026-12-31T17:03:03.071622+00:00",
+   "topic": "guide.1",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4ddd891e748dcb49",
+   "measured_at": "2026-12-31T17:03:03.071624+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4ddd891e748dcb49",
+   "measured_at": "2026-12-31T17:03:03.071625+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4ddd891e748dcb49",
+   "measured_at": "2026-12-31T17:03:03.071627+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4ddd891e748dcb49",
+   "measured_at": "2026-12-31T17:03:03.071628+00:00",
+   "topic": "matchup.155",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7356e79a3f364ff1",
+   "measured_at": "2026-12-31T17:03:03.071629+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7356e79a3f364ff1",
+   "measured_at": "2026-12-31T17:03:03.071631+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7356e79a3f364ff1",
+   "measured_at": "2026-12-31T17:03:03.071632+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7356e79a3f364ff1",
+   "measured_at": "2026-12-31T17:03:03.071634+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e799e3eac4c504e3",
+   "measured_at": "2026-12-31T17:03:03.071635+00:00",
+   "topic": "guide.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e799e3eac4c504e3",
+   "measured_at": "2026-12-31T17:03:03.071636+00:00",
+   "topic": "guide.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e799e3eac4c504e3",
+   "measured_at": "2026-12-31T17:03:03.071638+00:00",
+   "topic": "guide.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "e799e3eac4c504e3",
+   "measured_at": "2026-12-31T17:03:03.071639+00:00",
+   "topic": "guide.4",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2134d1e44281a15f",
+   "measured_at": "2026-12-31T17:03:03.071640+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2134d1e44281a15f",
+   "measured_at": "2026-12-31T17:03:03.071642+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2134d1e44281a15f",
+   "measured_at": "2026-12-31T17:03:03.071643+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2134d1e44281a15f",
+   "measured_at": "2026-12-31T17:03:03.071645+00:00",
+   "topic": "guide.3",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0bf8f5390e71f9ce",
+   "measured_at": "2026-12-31T17:03:03.071646+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0bf8f5390e71f9ce",
+   "measured_at": "2026-12-31T17:03:03.071647+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0bf8f5390e71f9ce",
+   "measured_at": "2026-12-31T17:03:03.071649+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0bf8f5390e71f9ce",
+   "measured_at": "2026-12-31T17:03:03.071650+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "260e1b5761bfba44",
+   "measured_at": "2026-12-31T17:03:03.071652+00:00",
+   "topic": "guide.7",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "260e1b5761bfba44",
+   "measured_at": "2026-12-31T17:03:03.071654+00:00",
+   "topic": "guide.7",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "260e1b5761bfba44",
+   "measured_at": "2026-12-31T17:03:03.071656+00:00",
+   "topic": "guide.7",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "260e1b5761bfba44",
+   "measured_at": "2026-12-31T17:03:03.071657+00:00",
+   "topic": "guide.7",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6ffbb2c5e8093f00",
+   "measured_at": "2026-12-31T17:03:03.071659+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6ffbb2c5e8093f00",
+   "measured_at": "2026-12-31T17:03:03.071660+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6ffbb2c5e8093f00",
+   "measured_at": "2026-12-31T17:03:03.071661+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "6ffbb2c5e8093f00",
+   "measured_at": "2026-12-31T17:03:03.071663+00:00",
+   "topic": "guide.6",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cc2242f9fe59b9a0",
+   "measured_at": "2026-12-31T17:03:03.071664+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cc2242f9fe59b9a0",
+   "measured_at": "2026-12-31T17:03:03.071665+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cc2242f9fe59b9a0",
+   "measured_at": "2026-12-31T17:03:03.071667+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cc2242f9fe59b9a0",
+   "measured_at": "2026-12-31T17:03:03.071668+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b1c08570c218c55",
+   "measured_at": "2026-12-31T17:03:03.071670+00:00",
+   "topic": "guide.10",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b1c08570c218c55",
+   "measured_at": "2026-12-31T17:03:03.071671+00:00",
+   "topic": "guide.10",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b1c08570c218c55",
+   "measured_at": "2026-12-31T17:03:03.071674+00:00",
+   "topic": "guide.10",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "1b1c08570c218c55",
+   "measured_at": "2026-12-31T17:03:03.071675+00:00",
+   "topic": "guide.10",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7b032ac04df85dbb",
+   "measured_at": "2026-12-31T17:03:03.071677+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7b032ac04df85dbb",
+   "measured_at": "2026-12-31T17:03:03.071678+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7b032ac04df85dbb",
+   "measured_at": "2026-12-31T17:03:03.071680+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7b032ac04df85dbb",
+   "measured_at": "2026-12-31T17:03:03.071681+00:00",
+   "topic": "guide.9",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7361a60778970e5f",
+   "measured_at": "2026-12-31T17:03:03.071682+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7361a60778970e5f",
+   "measured_at": "2026-12-31T17:03:03.071684+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7361a60778970e5f",
+   "measured_at": "2026-12-31T17:03:03.071685+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "7361a60778970e5f",
+   "measured_at": "2026-12-31T17:03:03.071687+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cebb88c65559a2f1",
+   "measured_at": "2026-12-31T17:03:03.071688+00:00",
+   "topic": "guide.13",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cebb88c65559a2f1",
+   "measured_at": "2026-12-31T17:03:03.071689+00:00",
+   "topic": "guide.13",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cebb88c65559a2f1",
+   "measured_at": "2026-12-31T17:03:03.071691+00:00",
+   "topic": "guide.13",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "cebb88c65559a2f1",
+   "measured_at": "2026-12-31T17:03:03.071692+00:00",
+   "topic": "guide.13",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d93f73431ed4ed0a",
+   "measured_at": "2026-12-31T17:03:03.071694+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d93f73431ed4ed0a",
+   "measured_at": "2026-12-31T17:03:03.071696+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d93f73431ed4ed0a",
+   "measured_at": "2026-12-31T17:03:03.071698+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d93f73431ed4ed0a",
+   "measured_at": "2026-12-31T17:03:03.071699+00:00",
+   "topic": "guide.12",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d6aef7250253ae19",
+   "measured_at": "2026-12-31T17:03:03.071701+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d6aef7250253ae19",
+   "measured_at": "2026-12-31T17:03:03.071702+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d6aef7250253ae19",
+   "measured_at": "2026-12-31T17:03:03.071703+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "d6aef7250253ae19",
+   "measured_at": "2026-12-31T17:03:03.071705+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8f20783342509629",
+   "measured_at": "2026-12-31T17:03:03.071706+00:00",
+   "topic": "guide.16",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8f20783342509629",
+   "measured_at": "2026-12-31T17:03:03.071708+00:00",
+   "topic": "guide.16",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8f20783342509629",
+   "measured_at": "2026-12-31T17:03:03.071710+00:00",
+   "topic": "guide.16",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "8f20783342509629",
+   "measured_at": "2026-12-31T17:03:03.071712+00:00",
+   "topic": "guide.16",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0e6382feb0534e30",
+   "measured_at": "2026-12-31T17:03:03.071713+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0e6382feb0534e30",
+   "measured_at": "2026-12-31T17:03:03.071715+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0e6382feb0534e30",
+   "measured_at": "2026-12-31T17:03:03.071716+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "0e6382feb0534e30",
+   "measured_at": "2026-12-31T17:03:03.071717+00:00",
+   "topic": "guide.15",
+   "variant": "story"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "11ff01b050960c36",
+   "measured_at": "2026-12-31T17:03:03.071720+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "11ff01b050960c36",
+   "measured_at": "2026-12-31T17:03:03.071722+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "11ff01b050960c36",
+   "measured_at": "2026-12-31T17:03:03.071723+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "11ff01b050960c36",
+   "measured_at": "2026-12-31T17:03:03.071724+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "165545327c1e424b",
+   "measured_at": "2026-12-31T17:03:03.071726+00:00",
+   "topic": "guide.19",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "165545327c1e424b",
+   "measured_at": "2026-12-31T17:03:03.071727+00:00",
+   "topic": "guide.19",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "165545327c1e424b",
+   "measured_at": "2026-12-31T17:03:03.071729+00:00",
+   "topic": "guide.19",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "165545327c1e424b",
+   "measured_at": "2026-12-31T17:03:03.071730+00:00",
+   "topic": "guide.19",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eab496d281abef4e",
+   "measured_at": "2026-12-31T17:03:03.071731+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eab496d281abef4e",
+   "measured_at": "2026-12-31T17:03:03.071733+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eab496d281abef4e",
+   "measured_at": "2026-12-31T17:03:03.071734+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "eab496d281abef4e",
+   "measured_at": "2026-12-31T17:03:03.071736+00:00",
+   "topic": "guide.18",
+   "variant": "question"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4b4ddc3742f839f5",
+   "measured_at": "2026-12-31T17:03:03.071737+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4b4ddc3742f839f5",
+   "measured_at": "2026-12-31T17:03:03.071738+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4b4ddc3742f839f5",
+   "measured_at": "2026-12-31T17:03:03.071740+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "4b4ddc3742f839f5",
+   "measured_at": "2026-12-31T17:03:03.071741+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14c3103231d70a68",
+   "measured_at": "2026-12-31T17:03:03.071743+00:00",
+   "topic": "guide.22",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14c3103231d70a68",
+   "measured_at": "2026-12-31T17:03:03.071744+00:00",
+   "topic": "guide.22",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14c3103231d70a68",
+   "measured_at": "2026-12-31T17:03:03.071745+00:00",
+   "topic": "guide.22",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "14c3103231d70a68",
+   "measured_at": "2026-12-31T17:03:03.071747+00:00",
+   "topic": "guide.22",
+   "variant": "listicle"
+  },
+  {
+   "channel": "blog",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2bbf94d302c3b199",
+   "measured_at": "2026-12-31T17:03:03.071748+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
+  },
+  {
+   "channel": "discord",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2bbf94d302c3b199",
+   "measured_at": "2026-12-31T17:03:03.071751+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
+  },
+  {
+   "channel": "telegram",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2bbf94d302c3b199",
+   "measured_at": "2026-12-31T17:03:03.071752+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
+  },
+  {
+   "channel": "twitter",
+   "clicks": 0,
+   "conversions": 0,
+   "extra": {},
+   "impressions": 0,
+   "item_id": "2bbf94d302c3b199",
+   "measured_at": "2026-12-31T17:03:03.071754+00:00",
+   "topic": "guide.21",
+   "variant": "listicle"
   }
  ],
  "prospects": {
@@ -193217,6 +199958,462 @@
    "live": false,
    "ok": true,
    "payload_preview": "Гайд: Windranger в патче 7.41\n\nWindranger: 48,4% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Null Talisman, Javelin.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтн"
+  },
+  {
+   "channel": "blog",
+   "detail": "wrote markdown file",
+   "external_id": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/blog/en/0b83e32cc27b5f38.md",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075393+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "0b83e32cc27b5f38",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|en|hero=25",
+    "title": "Guide: Lina on patch 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "0b83e32cc27b5f38",
+   "live": true,
+   "ok": true,
+   "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+  },
+  {
+   "channel": "discord",
+   "detail": "discord disabled or uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075393+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "0b83e32cc27b5f38",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|en|hero=25",
+    "title": "Guide: Lina on patch 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "0b83e32cc27b5f38",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+  },
+  {
+   "channel": "telegram",
+   "detail": "telegram disabled/uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075393+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "0b83e32cc27b5f38",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|en|hero=25",
+    "title": "Guide: Lina on patch 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "0b83e32cc27b5f38",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+  },
+  {
+   "channel": "twitter",
+   "detail": "twitter disabled/uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075393+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "0b83e32cc27b5f38",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|en|hero=25",
+    "title": "Guide: Lina on patch 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "0b83e32cc27b5f38",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+  },
+  {
+   "channel": "blog",
+   "detail": "wrote markdown file",
+   "external_id": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/blog/en/426a07a7fa33efcb.md",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075422+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "426a07a7fa33efcb",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lion"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      26
+     ],
+     "hero_names": [
+      "Lion"
+     ]
+    },
+    "signature": "guide.26|guide|en|hero=26",
+    "title": "Guide: Lion on patch 7.41",
+    "topic": "guide.26",
+    "variant": "story"
+   },
+   "item_id": "426a07a7fa33efcb",
+   "live": true,
+   "ok": true,
+   "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+  },
+  {
+   "channel": "discord",
+   "detail": "discord disabled or uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075422+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "426a07a7fa33efcb",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lion"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      26
+     ],
+     "hero_names": [
+      "Lion"
+     ]
+    },
+    "signature": "guide.26|guide|en|hero=26",
+    "title": "Guide: Lion on patch 7.41",
+    "topic": "guide.26",
+    "variant": "story"
+   },
+   "item_id": "426a07a7fa33efcb",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+  },
+  {
+   "channel": "telegram",
+   "detail": "telegram disabled/uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075422+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "426a07a7fa33efcb",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lion"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      26
+     ],
+     "hero_names": [
+      "Lion"
+     ]
+    },
+    "signature": "guide.26|guide|en|hero=26",
+    "title": "Guide: Lion on patch 7.41",
+    "topic": "guide.26",
+    "variant": "story"
+   },
+   "item_id": "426a07a7fa33efcb",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+  },
+  {
+   "channel": "twitter",
+   "detail": "twitter disabled/uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.075422+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "426a07a7fa33efcb",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lion"
+    },
+    "locale": "en",
+    "media": {
+     "hero_ids": [
+      26
+     ],
+     "hero_names": [
+      "Lion"
+     ]
+    },
+    "signature": "guide.26|guide|en|hero=26",
+    "title": "Guide: Lion on patch 7.41",
+    "topic": "guide.26",
+    "variant": "story"
+   },
+   "item_id": "426a07a7fa33efcb",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+  },
+  {
+   "channel": "blog",
+   "detail": "wrote markdown file",
+   "external_id": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/blog/ru/9dde0b6c609b5251.md",
+   "item": {
+    "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.077023+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "9dde0b6c609b5251",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "ru",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|ru|hero=25",
+    "title": "Гайд: Lina в патче 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "9dde0b6c609b5251",
+   "live": true,
+   "ok": true,
+   "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
+  },
+  {
+   "channel": "discord",
+   "detail": "discord disabled or uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.077023+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "9dde0b6c609b5251",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "ru",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|ru|hero=25",
+    "title": "Гайд: Lina в патче 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "9dde0b6c609b5251",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
+  },
+  {
+   "channel": "telegram",
+   "detail": "telegram disabled/uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.077023+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "9dde0b6c609b5251",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "ru",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|ru|hero=25",
+    "title": "Гайд: Lina в патче 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "9dde0b6c609b5251",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
+  },
+  {
+   "channel": "twitter",
+   "detail": "twitter disabled/uncredentialed (dry run)",
+   "external_id": "",
+   "item": {
+    "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+    "channel": "blog",
+    "created_at": "2026-12-31T17:03:03.077023+00:00",
+    "hashtags": [
+     "#Dota2",
+     "#Dota",
+     "#DraftMasterAI"
+    ],
+    "item_id": "9dde0b6c609b5251",
+    "kind": "guide",
+    "links": {
+     "home": "https://www.draftmaster.wiki",
+     "site": "https://www.draftmaster.wiki/hero/lina"
+    },
+    "locale": "ru",
+    "media": {
+     "hero_ids": [
+      25
+     ],
+     "hero_names": [
+      "Lina"
+     ]
+    },
+    "signature": "guide.25|guide|ru|hero=25",
+    "title": "Гайд: Lina в патче 7.41",
+    "topic": "guide.25",
+    "variant": "story"
+   },
+   "item_id": "9dde0b6c609b5251",
+   "live": false,
+   "ok": true,
+   "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
   }
  ],
  "runs": [
@@ -220361,6 +227558,516 @@
      "script_id": "guide-ru-563a9fbf"
     }
    ]
+  },
+  {
+   "allow_publish": false,
+   "day": "2026-12-31",
+   "items_created": 3,
+   "metrics_ingested": 612,
+   "optimizer_note": "Best variant is 'data-led' (mean score 0.0, CTR 0.0%, n=1764). Weight future output toward it.",
+   "outreach": {
+    "candidates": 5,
+    "messages": 5,
+    "paths": [
+     "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/outreach/creator_mid-lane-lab.md",
+     "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/outreach/creator_carry-clinic.md",
+     "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/outreach/creator_offlane-academy.md",
+     "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/outreach/community_ru-dota.md",
+     "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/outreach/analyst_stat-line.md"
+    ]
+   },
+   "publish_results": [
+    {
+     "channel": "blog",
+     "detail": "wrote markdown file",
+     "external_id": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/blog/en/0b83e32cc27b5f38.md",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075393+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "0b83e32cc27b5f38",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|en|hero=25",
+      "title": "Guide: Lina on patch 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "0b83e32cc27b5f38",
+     "live": true,
+     "ok": true,
+     "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+    },
+    {
+     "channel": "discord",
+     "detail": "discord disabled or uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075393+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "0b83e32cc27b5f38",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|en|hero=25",
+      "title": "Guide: Lina on patch 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "0b83e32cc27b5f38",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+    },
+    {
+     "channel": "telegram",
+     "detail": "telegram disabled/uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075393+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "0b83e32cc27b5f38",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|en|hero=25",
+      "title": "Guide: Lina on patch 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "0b83e32cc27b5f38",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+    },
+    {
+     "channel": "twitter",
+     "detail": "twitter disabled/uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075393+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "0b83e32cc27b5f38",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|en|hero=25",
+      "title": "Guide: Lina on patch 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "0b83e32cc27b5f38",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Guide: Lina on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Bottle, Null Talisman.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → ht"
+    },
+    {
+     "channel": "blog",
+     "detail": "wrote markdown file",
+     "external_id": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/blog/en/426a07a7fa33efcb.md",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075422+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "426a07a7fa33efcb",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lion"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        26
+       ],
+       "hero_names": [
+        "Lion"
+       ]
+      },
+      "signature": "guide.26|guide|en|hero=26",
+      "title": "Guide: Lion on patch 7.41",
+      "topic": "guide.26",
+      "variant": "story"
+     },
+     "item_id": "426a07a7fa33efcb",
+     "live": true,
+     "ok": true,
+     "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+    },
+    {
+     "channel": "discord",
+     "detail": "discord disabled or uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075422+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "426a07a7fa33efcb",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lion"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        26
+       ],
+       "hero_names": [
+        "Lion"
+       ]
+      },
+      "signature": "guide.26|guide|en|hero=26",
+      "title": "Guide: Lion on patch 7.41",
+      "topic": "guide.26",
+      "variant": "story"
+     },
+     "item_id": "426a07a7fa33efcb",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+    },
+    {
+     "channel": "telegram",
+     "detail": "telegram disabled/uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075422+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "426a07a7fa33efcb",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lion"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        26
+       ],
+       "hero_names": [
+        "Lion"
+       ]
+      },
+      "signature": "guide.26|guide|en|hero=26",
+      "title": "Guide: Lion on patch 7.41",
+      "topic": "guide.26",
+      "variant": "story"
+     },
+     "item_id": "426a07a7fa33efcb",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+    },
+    {
+     "channel": "twitter",
+     "detail": "twitter disabled/uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Early game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.075422+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "426a07a7fa33efcb",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lion"
+      },
+      "locale": "en",
+      "media": {
+       "hero_ids": [
+        26
+       ],
+       "hero_names": [
+        "Lion"
+       ]
+      },
+      "signature": "guide.26|guide|en|hero=26",
+      "title": "Guide: Lion on patch 7.41",
+      "topic": "guide.26",
+      "variant": "story"
+     },
+     "item_id": "426a07a7fa33efcb",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Guide: Lion on patch 7.41\n\nEarly game usually builds around: Boots of Speed, Tranquil Boots, Bracer.\n\nAfter that it is about timings, not a fixed build — DraftMaster AI generates the item list from the enemy draft instead of a default guide.\n\nDraft it, then tell me I'm wrong. → h"
+    },
+    {
+     "channel": "blog",
+     "detail": "wrote markdown file",
+     "external_id": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/blog/ru/9dde0b6c609b5251.md",
+     "item": {
+      "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.077023+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "9dde0b6c609b5251",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "ru",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|ru|hero=25",
+      "title": "Гайд: Lina в патче 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "9dde0b6c609b5251",
+     "live": true,
+     "ok": true,
+     "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
+    },
+    {
+     "channel": "discord",
+     "detail": "discord disabled or uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.077023+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "9dde0b6c609b5251",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "ru",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|ru|hero=25",
+      "title": "Гайд: Lina в патче 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "9dde0b6c609b5251",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
+    },
+    {
+     "channel": "telegram",
+     "detail": "telegram disabled/uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.077023+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "9dde0b6c609b5251",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "ru",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|ru|hero=25",
+      "title": "Гайд: Lina в патче 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "9dde0b6c609b5251",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
+    },
+    {
+     "channel": "twitter",
+     "detail": "twitter disabled/uncredentialed (dry run)",
+     "external_id": "",
+     "item": {
+      "body": "Lina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nСоберите драфт и попробуйте меня опровергнуть. → https://www.draftmaster.wiki",
+      "channel": "blog",
+      "created_at": "2026-12-31T17:03:03.077023+00:00",
+      "hashtags": [
+       "#Dota2",
+       "#Dota",
+       "#DraftMasterAI"
+      ],
+      "item_id": "9dde0b6c609b5251",
+      "kind": "guide",
+      "links": {
+       "home": "https://www.draftmaster.wiki",
+       "site": "https://www.draftmaster.wiki/hero/lina"
+      },
+      "locale": "ru",
+      "media": {
+       "hero_ids": [
+        25
+       ],
+       "hero_names": [
+        "Lina"
+       ]
+      },
+      "signature": "guide.25|guide|ru|hero=25",
+      "title": "Гайд: Lina в патче 7.41",
+      "topic": "guide.25",
+      "variant": "story"
+     },
+     "item_id": "9dde0b6c609b5251",
+     "live": false,
+     "ok": true,
+     "payload_preview": "Гайд: Lina в патче 7.41\n\nLina: 47,0% винрейта на текущем патче.\n\nРанняя игра обычно строится вокруг: Boots of Speed, Bottle, Null Talisman.\n\nДальше важны тайминги, а не шаблонный билд — DraftMaster AI подбирает предметы под конкретный вражеский драфт, а не по дефолтному гайду.\n\nС"
+    }
+   ],
+   "published_dry": 9,
+   "published_live": 3,
+   "started_at": "2026-12-31T17:03:03.070451+00:00",
+   "variant_chosen": "story",
+   "videos": [
+    {
+     "dir": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/video/en",
+     "duration_seconds": 12.0,
+     "ffmpeg": false,
+     "mp4": "",
+     "script_id": "guide-en-5f8a1da2"
+    },
+    {
+     "dir": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/video/en",
+     "duration_seconds": 12.0,
+     "ffmpeg": false,
+     "mp4": "",
+     "script_id": "guide-en-2cd56a9c"
+    },
+    {
+     "dir": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/video/ru",
+     "duration_seconds": 12.0,
+     "ffmpeg": false,
+     "mp4": "",
+     "script_id": "guide-ru-7968598a"
+    },
+    {
+     "dir": "/home/runner/work/DraftMaster-AI/DraftMaster-AI/data/growth/out/video/ru",
+     "duration_seconds": 12.0,
+     "ffmpeg": false,
+     "mp4": "",
+     "script_id": "guide-ru-ebf1d6a9"
+    }
+   ]
   }
  ],
  "schema_version": 1,
@@ -220369,35 +228076,35 @@
    "clicks": 0,
    "conversions": 0,
    "impressions": 0,
-   "n": 1704,
+   "n": 1764,
    "score": 0.0
   },
   "hook-first": {
    "clicks": 0,
    "conversions": 0,
    "impressions": 0,
-   "n": 1692,
+   "n": 1752,
    "score": 0.0
   },
   "listicle": {
    "clicks": 0,
    "conversions": 0,
    "impressions": 0,
-   "n": 1680,
+   "n": 1752,
    "score": 0.0
   },
   "question": {
    "clicks": 0,
    "conversions": 0,
    "impressions": 0,
-   "n": 1680,
+   "n": 1752,
    "score": 0.0
   },
   "story": {
    "clicks": 0,
    "conversions": 0,
    "impressions": 0,
-   "n": 8544,
+   "n": 8892,
    "score": 0.0
   }
  }
